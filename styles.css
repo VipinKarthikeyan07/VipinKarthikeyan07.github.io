@@ -1,0 +1,33 @@
+/* 1. Element Selector */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 40px;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* 2. ID Selector */
+#main-title {
+    color: #004080; /* A professional navy blue */
+    text-align: center;
+}
+
+/* 3. Class Selector */
+.project-heading {
+    color: #007bff;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 5px;
+}
+
+/* 4. Pseudoclass for Links */
+a {
+    color: #007bff;
+    text-decoration: none;
+    transition: 0.3s; /* Makes the color change smooth */
+}
+
+a:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
